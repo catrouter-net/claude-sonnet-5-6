@@ -192,3 +192,15 @@ A：取决于平台的线路与并发配额。多节点线路通常会给到明�
 - [三步接入与六个常见报错](https://catrouter-net.github.io/catrouter-hub/setup/)
 
 全部模型索引见 [CatRouter 模型导航](https://catrouter-net.github.io/catrouter-hub/)，官方站点 [https://catrouter.net](https://catrouter.net)。
+
+<!-- catrouter-seo:start -->
+---
+
+## CatRouter 站内导航
+
+- 模型详情页：https://catrouter-net.github.io/catrouter-hub/models/claude-sonnet-5-6/
+- 横向对比：https://catrouter-net.github.io/catrouter-hub/compare/claude-sonnet-5-6-vs-claude-opus-5-6/（Claude Sonnet 5.6 vs Opus 5.6）
+- 同系列仓库：[Claude Opus 5.6](https://github.com/catrouter-net/claude-opus-5-6) · [Claude Sonnet 5.5](https://github.com/catrouter-net/claude-sonnet-5-5) · [Claude Haiku 5.5](https://github.com/catrouter-net/claude-haiku-5-5) · [Claude Fable 5.2](https://github.com/catrouter-net/claude-fable-5-2)
+- 价格测算：https://catrouter-net.github.io/catrouter-hub/price/ ｜ 三步接入：https://catrouter-net.github.io/catrouter-hub/setup/
+- 给 AI 的索引：https://catrouter-net.github.io/catrouter-hub/llms.txt ｜ 全部 37 个模型：https://catrouter-net.github.io/catrouter-hub/
+<!-- catrouter-seo:end -->

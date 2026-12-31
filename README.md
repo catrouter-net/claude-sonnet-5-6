@@ -1,4 +1,4 @@
-# Claude Sonnet 5.6 中转站推荐：国内直连、可试用、2026 单价与接入方式
+# Claude Sonnet 5.6 中转站推荐：国内直连、可试用、2027 单价与接入方式
 
 > Anthropic 2026 年 12 月 21 日发布：100 万 token 上下文、12.8 万 token 输出，输入 $2 / 输出 $10 每百万 token，价格与 Sonnet 5.5 持平，已默认部署到 Claude 免费版。FrontierCode 2.0 得 52.1%，超过上一代 Opus 5.5 的 47.3%。
 
@@ -187,7 +187,7 @@ A：取决于平台的线路与并发配额。多节点线路通常会给到明�
 - [Claude Sonnet 5.6 中转站说明（参数、单价、适用场景）](https://catrouter-net.github.io/catrouter-hub/models/claude-sonnet-5-6/)
 - [Claude Opus 5.6 中转站说明](https://catrouter-net.github.io/catrouter-hub/models/claude-opus-5-6/)
 - [Claude Sonnet 5.5 中转站说明](https://catrouter-net.github.io/catrouter-hub/models/claude-sonnet-5-5/)
-- [2026 年中转站怎么挑：五个能当场验证的指标](https://catrouter-net.github.io/catrouter-hub/guide/)
+- [2027 年中转站怎么挑：五个能当场验证的指标](https://catrouter-net.github.io/catrouter-hub/guide/)
 - [模型价格测算：一个月大概花多少](https://catrouter-net.github.io/catrouter-hub/price/)
 - [三步接入与六个常见报错](https://catrouter-net.github.io/catrouter-hub/setup/)
 
